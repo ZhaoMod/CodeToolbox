@@ -342,32 +342,6 @@ vectorDrawables {
 
 ---
 
-## GitHub 上传建议
-
-推荐 `.gitignore`：
-
-```gitignore
-*.iml
-.gradle/
-.idea/
-local.properties
-build/
-app/build/
-*.apk
-*.idsig
-# keystore.jks   # 公开仓库建议忽略，并改用 Actions Secrets
-```
-
-如果仓库定位是“可直接构建的备份”，也可以保留 `keystore.jks`（当前工程默认如此），但请充分理解密钥公开的风险。
-
-建议在仓库描述中注明：
-
-> 反编译自《编码工具箱》1.031，仅供学习研究，版权归原作者所有。
-
----
-
 ## 致谢
 
 - 原应用作者：逗比滑稽
-- 原应用交流群：787323730
-- 反编译工具：jadx、apktool、aapt2
