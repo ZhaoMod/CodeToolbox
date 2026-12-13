@@ -4,7 +4,7 @@
 
 ---
 
-## ⚠️ 免责声明与版权
+## 免责声明与版权
 
 - 本工程**仅供学习、研究与个人备份**，请勿用于商业用途或二次分发。
 - 原应用《编码工具箱》版权归原作者 **逗比滑稽** 所有（[bbs.binmt.cc uid=48894](https://bbs.binmt.cc/home.php?mod=space&uid=48894&do=profile)，QQ 群 `787323730`）。
@@ -213,13 +213,6 @@ signingConfigs {
 CN = CodeToolboxRestored
 SHA-256 = 58d5d3db6fbea2c22ea90b5d60921434941ab7013a059afb3b16c6c71d1bc689
 ```
-
-> 🔐 **上传 GitHub 前请注意**：`keystore.jks` 和明文密码一起公开，意味着任何人都能用同一密钥签名。若你介意，请：
-> 1. 删除仓库中的 `keystore.jks`；
-> 2. 在 `build.gradle` 中改用环境变量读取；
-> 3. 重新生成密钥，并同步更新下方签名校验值；
-> 4. 将 `keystore.jks`、`local.properties`、`*.apk` 加入 `.gitignore`。
-
 ### 签名校验（重要）
 
 原应用在 `UtilActivity.setHandler()` 中内置了签名校验。若签名不匹配，它会故意把内部 `Handler` 替换成未初始化的假 Activity，导致点击“加密 / 解密”时 NPE 闪退。
