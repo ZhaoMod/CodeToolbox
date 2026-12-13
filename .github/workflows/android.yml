@@ -59,17 +59,17 @@ jobs:
         run: ./gradlew :app:assembleRelease --stacktrace
 
       - name: Rename APK
-        run: cp app/build/outputs/apk/release/app-release.apk "编码工具箱_1.031_release.apk"
+        run: cp app/build/outputs/apk/release/app-release.apk "CodeToolbox_1.031_release.apk"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: CodeToolbox-1.031-release
-          path: 编码工具箱_1.031_release.apk
+          path: CodeToolbox_1.031_release.apk
           if-no-files-found: error
 
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: 编码工具箱_1.031_release.apk
+          files: CodeToolbox_1.031_release.apk
