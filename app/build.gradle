@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+def keystorePath = System.getenv("KEYSTORE_PATH") ?: "../keystore.jks"
+
+android {
+    namespace 'com.doubihuaji.Tool'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.doubihuaji.Tool"
+        minSdk 19
+        targetSdk 28
+        versionCode 1
+        versionName "1.031"
+
+        vectorDrawables {
+            generatedDensities = []
+        }
+    }
+
+    signingConfigs {
+        release {
+            storeFile file(keystorePath)
+            storePassword System.getenv("KEYSTORE_PASSWORD") ?: "123456"
+            keyAlias System.getenv("KEY_ALIAS") ?: "codetoolbox"
+            keyPassword System.getenv("KEY_PASSWORD") ?: "123456"
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.compilerArgs += ["-Xlint:all", "-Xlint:-processing"]
+}

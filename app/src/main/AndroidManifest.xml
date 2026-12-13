@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="1.031"
+    android:compileSdkVersion="33"
+    android:compileSdkVersionCodename="13"
+    package="com.doubihuaji.Tool"
+    platformBuildVersionCode="33"
+    platformBuildVersionName="13">
+    <uses-sdk
+        android:minSdkVersion="19"
+        android:targetSdkVersion="28"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application
+        android:theme="@style/theme_default"
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher"
+        android:name="com.doubihuaji.Tool.App"
+        android:debuggable="true"
+        android:largeHeap="true">
+        <activity
+            android:label="@string/app_name"
+            android:name="com.doubihuaji.Tool.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.doubihuaji.Tool.util.BaseActivity"/>
+        <activity android:name="com.doubihuaji.Tool.WeiActivity"/>
+        <activity android:name="com.doubihuaji.Tool.SettingsActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.CodeActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.AesActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.DesActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.Rc4Activity"/>
+        <activity android:name="com.doubihuaji.Tool.util.RsaActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.HashActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.JfActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.DxxActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.TimeActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.AsciiActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.RegexActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.FloatActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.HexStrActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.HexActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.ReplaceActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.CrcActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.TimefileActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.DexActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.JgActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.FixActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.StubActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.FzActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.FileByteActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.FileSplitActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.FileMergeActivity"/>
+        <activity android:name="com.doubihuaji.Tool.util.ArmHexActivity"/>
+    </application>
+</manifest>

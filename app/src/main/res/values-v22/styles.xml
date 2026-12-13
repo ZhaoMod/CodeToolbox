@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="theme_dialog_alert" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert">
+        <item name="android:colorForeground">?attr/color_background</item>
+        <item name="android:colorBackground">?attr/color_background</item>
+        <item name="android:textColorPrimary">?attr/color_text_primary</item>
+        <item name="android:textColor">?attr/color_text_primary</item>
+        <item name="android:dialogCornerRadius">28dp</item>
+    </style>
+</resources>

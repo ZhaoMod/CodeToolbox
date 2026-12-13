@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:title="512"/>
+    <item android:title="1024"/>
+    <item android:title="2048"/>
+    <item android:title="3072"/>
+    <item android:title="4096"/>
+</menu>

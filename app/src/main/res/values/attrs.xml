@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="color_primary" format="color">
+    </attr>
+    <attr name="color_accent" format="color">
+    </attr>
+    <attr name="color_unused" format="color">
+    </attr>
+    <attr name="color_primary_dark" format="color">
+    </attr>
+    <attr name="color_primary_light" format="color">
+    </attr>
+    <attr name="color_background" format="color">
+    </attr>
+    <attr name="color_background_bar" format="color">
+    </attr>
+    <attr name="color_background_page" format="color">
+    </attr>
+    <attr name="color_divider" format="color">
+    </attr>
+    <attr name="color_text_primary" format="color">
+    </attr>
+    <attr name="color_text_secondary" format="color">
+    </attr>
+    <attr name="color_dialog_background" format="color">
+    </attr>
+    <attr name="color_background_page_alt" format="color">
+    </attr>
+    <attr name="color_card" format="color">
+    </attr>
+    <attr name="color_ripple" format="color">
+    </attr>
+    <attr name="color_icon" format="color">
+    </attr>
+</resources>

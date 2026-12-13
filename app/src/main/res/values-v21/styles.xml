@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="theme_default" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#009688</item>
+        <item name="android:colorPrimaryDark">#009688</item>
+        <item name="android:colorAccent">#39c5bb</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#009688</item>
+        <item name="color_accent">#39c5bb</item>
+        <item name="color_primary_dark">#008d7f</item>
+        <item name="color_primary_light">#88cac3</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_dialog" parent="@android:style/Theme.DeviceDefault.Light.Dialog">
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/color_text_primary</item>
+    </style>
+    <style name="theme_dialog_alert" parent="@android:style/Theme.DeviceDefault.Light.Dialog.Alert">
+        <item name="android:colorForeground">?attr/color_background</item>
+        <item name="android:colorBackground">?attr/color_background</item>
+        <item name="android:textColorPrimary">?attr/color_text_primary</item>
+        <item name="android:textColor">?attr/color_text_primary</item>
+    </style>
+    <style name="theme_popup_menu" parent="@android:style/Widget.PopupMenu">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">?attr/color_text_primary</item>
+        <item name="android:popupBackground">?attr/color_background</item>
+    </style>
+    <style name="theme_default_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#009688</item>
+        <item name="android:colorPrimaryDark">#009688</item>
+        <item name="android:colorAccent">#39c5bb</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#009688</item>
+        <item name="color_accent">#39c5bb</item>
+        <item name="color_primary_dark">#008d7f</item>
+        <item name="color_primary_light">#88cac3</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+    <style name="theme_orange" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#f18701</item>
+        <item name="android:colorPrimaryDark">#f18701</item>
+        <item name="android:colorAccent">#faaf00</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#f18701</item>
+        <item name="color_accent">#faaf00</item>
+        <item name="color_primary_dark">#dd7b00</item>
+        <item name="color_primary_light">#ffb300</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_orange_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#975501</item>
+        <item name="android:colorPrimaryDark">#975501</item>
+        <item name="android:colorAccent">#c37811</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#975501</item>
+        <item name="color_accent">#c37811</item>
+        <item name="color_primary_dark">#804800</item>
+        <item name="color_primary_light">#c79011</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+    <style name="theme_light_blue" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#1e88e5</item>
+        <item name="android:colorPrimaryDark">#1e88e5</item>
+        <item name="android:colorAccent">#41a2f0</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#1e88e5</item>
+        <item name="color_accent">#41a2f0</item>
+        <item name="color_primary_dark">#1678ce</item>
+        <item name="color_primary_light">#c6e4fc</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_light_blue_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#1560a2</item>
+        <item name="android:colorPrimaryDark">#1560a2</item>
+        <item name="android:colorAccent">#196ab1</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#1560a2</item>
+        <item name="color_accent">#196ab1</item>
+        <item name="color_primary_dark">#105490</item>
+        <item name="color_primary_light">#1e88e5</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+    <style name="theme_pink" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#ed7099</item>
+        <item name="android:colorPrimaryDark">#ed7099</item>
+        <item name="android:colorAccent">#e3779a</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#ed7099</item>
+        <item name="color_accent">#e3779a</item>
+        <item name="color_primary_dark">#d06588</item>
+        <item name="color_primary_light">#f8d7e1</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_pink_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#994863</item>
+        <item name="android:colorPrimaryDark">#994863</item>
+        <item name="android:colorAccent">#985068</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#994863</item>
+        <item name="color_accent">#985068</item>
+        <item name="color_primary_dark">#813e55</item>
+        <item name="color_primary_light">#ab5370</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+    <style name="theme_blue" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#3949ab</item>
+        <item name="android:colorPrimaryDark">#3949ab</item>
+        <item name="android:colorAccent">#3f51b5</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#3949ab</item>
+        <item name="color_accent">#3f51b5</item>
+        <item name="color_primary_dark">#303e95</item>
+        <item name="color_primary_light">#485ace</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_blue_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#2f3c8d</item>
+        <item name="android:colorPrimaryDark">#2f3c8d</item>
+        <item name="android:colorAccent">#353c8d</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#2f3c8d</item>
+        <item name="color_accent">#353c8d</item>
+        <item name="color_primary_dark">#29347b</item>
+        <item name="color_primary_light">#3e4eb1</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+    <style name="theme_green" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#3c9040</item>
+        <item name="android:colorPrimaryDark">#3c9040</item>
+        <item name="android:colorAccent">#43a047</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#3c9040</item>
+        <item name="color_accent">#43a047</item>
+        <item name="color_primary_dark">#348038</item>
+        <item name="color_primary_light">#4cb651</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_green_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#285f2a</item>
+        <item name="android:colorPrimaryDark">#285f2a</item>
+        <item name="android:colorAccent">#2e5f2a</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#285f2a</item>
+        <item name="color_accent">#2e5f2a</item>
+        <item name="color_primary_dark">#215122</item>
+        <item name="color_primary_light">#317a34</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+    <style name="theme_far_peak_blue" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#5f75ab</item>
+        <item name="android:colorPrimaryDark">#5f75ab</item>
+        <item name="android:colorAccent">#677aa9</item>
+        <item name="android:navigationBarColor">#ffffff</item>
+        <item name="color_primary">#5f75ab</item>
+        <item name="color_accent">#677aa9</item>
+        <item name="color_primary_dark">#596c9d</item>
+        <item name="color_primary_light">#6d86c3</item>
+        <item name="color_background">#ffffff</item>
+        <item name="color_background_bar">#ffffff</item>
+        <item name="color_background_page">#f5f5f5</item>
+        <item name="color_divider">#d7d7d7</item>
+        <item name="color_text_primary">#000000</item>
+        <item name="color_text_secondary">#666666</item>
+        <item name="color_dialog_background">#ffffff</item>
+        <item name="color_background_page_alt">#f0f0f0</item>
+        <item name="color_card">#ffffff</item>
+        <item name="color_ripple">#e1e1e1</item>
+        <item name="color_icon">#000000</item>
+    </style>
+    <style name="theme_far_peak_blue_night" parent="@android:style/Theme.Material.Light.DarkActionBar">
+        <item name="android:popupMenuStyle">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/theme_popup_menu</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/theme_popup_menu</item>
+        <item name="android:colorPrimary">#475d92</item>
+        <item name="android:colorPrimaryDark">#475d92</item>
+        <item name="android:colorAccent">#4d649b</item>
+        <item name="android:navigationBarColor">#151515</item>
+        <item name="color_primary">#475d92</item>
+        <item name="color_accent">#4d649b</item>
+        <item name="color_primary_dark">#3d5180</item>
+        <item name="color_primary_light">#566fae</item>
+        <item name="color_background">#303030</item>
+        <item name="color_background_bar">#212121</item>
+        <item name="color_background_page">#303030</item>
+        <item name="color_divider">#494949</item>
+        <item name="color_text_primary">#ffffff</item>
+        <item name="color_text_secondary">#909090</item>
+        <item name="color_dialog_background">#303030</item>
+        <item name="color_background_page_alt">#303030</item>
+        <item name="color_card">#252525</item>
+        <item name="color_ripple">#1c1c1c</item>
+        <item name="color_icon">#ffffff</item>
+    </style>
+</resources>
